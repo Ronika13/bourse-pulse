@@ -1,0 +1,57 @@
+
+{
+  "id": "bourse-pulse",
+  "name": "نبض بورس | سامانه هوشمند تحلیل بازار سرمایه ایران",
+  "short_name": "نبض بورس",
+  "description": "سامانه هوشمند پایش، تحلیل و ارزیابی بازار سرمایه ایران، بررسی صنایع، تحلیل نمادها و شبیه‌سازی سبد سرمایه‌گذاری.",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F4F7FB",
+  "theme_color": "#14243A",
+  "categories": [
+    "finance",
+    "business",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "داشبورد بازار",
+      "short_name": "داشبورد",
+      "url": "./"
+    },
+    {
+      "name": "تحلیل بازار",
+      "short_name": "تحلیل",
+      "url": "./?page=daily"
+    },
+    {
+      "name": "تحلیل نمادها",
+      "short_name": "نمادها",
+      "url": "./?page=symbols"
+    }
+  ]
+}
